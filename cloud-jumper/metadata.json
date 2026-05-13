@@ -1,0 +1,6 @@
+{
+  "name": "Cloud Jumper",
+  "description": "Un juego de plataformas vertical donde saltas sobre nubes para alcanzar nuevas alturas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
